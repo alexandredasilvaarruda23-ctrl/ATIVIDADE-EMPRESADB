@@ -1,0 +1,3 @@
+USE EmpresaDB
+
+ALTER TABLE Funcionarios ALTER COLUMN Cargo VARCHAR (200);
